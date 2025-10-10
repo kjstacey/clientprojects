@@ -1,0 +1,87 @@
+ All right, so we are recording right now.
+ This is kind of a post focus group of the game dev class after they have had a client
+ developed project.
+ So the first question I have to ask for you is what did you learn through the team project
+ experience that you feel can translate to work experience?
+ Working around each other's schedules to get together, meeting that moment, time and
+ skills.
+ When you get up to it, you might have to be flexible when another team changes an idea.
+ Looking at the project you did for 4-17 and this project.
+ How would you compare your enjoyment of completing the project?
+ I like this one a lot more because it was a lot more hands on VR and it was newer I
+ think like learning it since like for my group last year we did a platformer that was kind
+ of like we've done that kind of same stuff in class we haven't really done like this
+ exactly in class so I thought it was an enjoyable learning curve.
+ I probably do learn a lot more through the course of this class more hands on so you're
+ able to experiment more with VR in the future of this game.
+ This felt more like you were applying what you were taught instead of just redoing what
+ you were taught for opportunity.
+ I prefer the project in the previous class because I made something so good, I did make
+ a VR game but the class taught us a lot of valuable skills such as the nap meshing and
+ stuff like that so I can integrate that into the game I already made.
+ How do you think that this course you continue using a real client with the team project?
+ Yes but I think a little bit more time for it because I feel like getting the GitHub
+ with a lot of us didn't know I used GitHub so that's a little bit and then just actually
+ working on doing this stuff I feel like shortening the amount of time we needed to do it.
+ I say yes because we had to come up with the requirements and actually do it like you
+ would in a work field like you had to send over our requirements to him figure out what
+ we needed and how do you feel that doing the project help you learn about the systems analysis
+ and design process?
+ So I work in particular, it's simple doing like a VR game, well a VR simulation you've
+ got to design with VR and then that's interesting because not everybody has access to VR and
+ controllers you know it's actually getting there so they had to work with the Unity VR
+ simulation software inside Unity so an interesting thing I think is like ours for instance was
+ working AOK on the laptop and then we tried to boot it up using the Unity's actual VR
+ and then throw it up some errors for itself I think that was an interesting design that's
+ an interesting problem you got to take into consideration when designing a project for
+ VR.
+ I think along those lines like working with different like different technologies where
+ we would develop it on computer and then have to test it in VR or play in VR it was
+ like there was like you said there were some errors that would come up every now and then
+ how did the feedback from the client motivate you to complete the project accurately over
+ feedback just from the instructor?
+ Like if you compared feedback between Sean and between me and the instructor how would
+ you compare the motivation that that would give you?
+ I don't feel like we had a lot of communication with him like outside of first being signed
+ in and when we just reviewed it so for me I thought the communication was the teacher
+ or what the teacher was better because we had more communication with the teacher.
+ Speaking to someone who was working on another project with that client same question how
+ was the motivation for doing the one project with the client over doing the other project
+ with the client?
+ I think it really just depends on the type of person you are personally I want to deliver
+ the product and if I don't deliver the product it kind of takes me off my own.
+ I think where from the client probably at least but me personally a bit more motivating
+ than the word from the instructor for me at least but that's a personality question
+ that I think is really important to me because I think it's really important to me to be a
+ member of the project and to be a member of the project and to be a member of the project.
+ I think it's really important to be a member of the project and to be a member of the project.
+ In general getting feedback from a faculty member or the client affect your enjoyment
+ and how.
+ I would say yes because positive feedback is always appreciated and it's always motivating.
+ Because August is constructive right I don't know it really depends sometimes in my personal
+ case I think it kind of makes it a little less funny just because then the more that
+ you talk to them you get information on it and it's tricks how much you can do freely
+ of your own motivation and of course you have to follow whatever the objective actually
+ is to make but the more that you talk to them and the less enjoyable it seems to become
+ for me at least.
+ For me personally I really like when I get a negative feedback from a client or the instructor
+ or something like that because I feel like positive feedback is like a pet on the back
+ and you're doing good whereas negative feedback is like a sprawl and it really feels like
+ people care when they give you negative feedback it's like they actually care a lot.
+ So like if like for instance in another class like senior project a dude called out that
+ one of our things that back it should have been added I was like you're so right it was
+ it but we messed up the version and we met together and my team at least we weren't up
+ in our feelings about it he was like yeah we're right we messed up.
+ I like for me personally the type of person I am I prefer negative feedback over positive
+ feedback negative feedback motivating for me because I want to do the best that I can
+ and if you're actually pushing me I'm like hey you care so I'm gonna try to like come
+ up to your standards.
+ Any other comments about the project and especially in regards to motivation, confidence and
+ knowledge or enjoyment.
+ Like we covered in the beginning this project helped us learn a lot.
+ For this project I did a lot of video editing and audio editing I've never done an audio
+ editing before downloading new software that added the audio so the audio would sound good
+ so I really like learning new stuff I'm slightly familiar with video editing or what to call
+ myself doing anything but audio editing skills I work in this.
+ I like learning new stuff so for me at least I really like that.
+ the next project.
