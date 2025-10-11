@@ -1,0 +1,13 @@
+construct,cohort,time,n,mean,ci_low,ci_high,sd
+Enjoyment,Year 1 (faculty),Pre,11,4.76,4.32,5.2,0.66
+Enjoyment,Year 1 (faculty),Post,11,4.95,4.34,5.56,0.61
+Enjoyment,Year 2 (client),Pre,19,4.37,4.11,4.62,0.53
+Enjoyment,Year 2 (client),Post,15,4.06,3.42,4.71,0.96
+Motivation,Year 1 (faculty),Pre,11,4.6,4.06,5.14,0.8
+Motivation,Year 1 (faculty),Post,11,4.75,4.17,5.33,0.71
+Motivation,Year 2 (client),Pre,19,4.06,3.79,4.34,0.55
+Motivation,Year 2 (client),Post,15,3.89,3.24,4.54,0.86
+Self-Efficacy,Year 1 (faculty),Pre,11,4.74,4.39,5.09,0.59
+Self-Efficacy,Year 1 (faculty),Post,11,5.14,4.73,5.55,0.53
+Self-Efficacy,Year 2 (client),Pre,19,3.0,2.51,3.49,0.93
+Self-Efficacy,Year 2 (client),Post,15,3.02,2.48,3.56,0.89

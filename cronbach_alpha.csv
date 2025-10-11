@@ -1,0 +1,7 @@
+construct,cohort,pre_alpha,post_alpha,note
+Enjoyment,Year 1,0.59,0.35,Post unstable (small n)
+Enjoyment,Year 2,-0.19,-0.3,Unstable (near-zero variance)
+Motivation,Year 1,0.74,0.73,Adequate
+Motivation,Year 2,0.34,0.53,Lower consistency Year2
+Self-Efficacy,Year 1,0.6,0.76,Adequate
+Self_Efficacy,Year 2,0.81,0.71,Adequate

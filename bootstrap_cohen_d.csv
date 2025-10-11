@@ -1,0 +1,4 @@
+construct,baseline_p,post_p,post_d_median,post_d_ci_low,post_d_ci_high,y1_mean_diff,y1_mean_ci_low,y1_mean_ci_high,notes
+Enjoyment,0.111,0.008,-1.119,-1.812,-0.494,--,--,small paired N
+Motivation,0.067,0.011,-1.116,-1.905,-0.421,--,--,small paired N
+Self-Efficacy,0.0,0.0,-2.912,-5.048,-1.85,--,--,small paired N
