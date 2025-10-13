@@ -1,0 +1,156 @@
+ All right first question what did you learn through the team project experience that you feel can translate to work experience
+ I mean lots of stuff it's like lots of
+ Projects in the middle order like team base and you have to work in a team
+ And so this like getting practice with that helps a lot in preparing us for that and just getting used to it getting adjusted to it
+ Knowing what it's like what I found was very good
+ Well, everybody has a different perspective on how to do certain things and like their workflow and how they
+ approach certain things, so it's really good to get that experience and
+ What I loved is a practical experience
+ So actually being able to work on something where the stakes are kind of high in a project base setting like this was
+ Any other contributions like question
+ All right moving on looking at the project you did in csc 4 17 and
+ The client base project or you can compare this VR room project and the AR client project
+ How would you compare your enjoyment of completing the project?
+ I think I would compare both of the projects from this class is like better because I feel like we've got them to at least our group
+ Got them to a much better state and like in me same with the room versus the previous one of the previous project was great
+ But it's like I feel like we're able to do a lot more with this because we weren't learning as much with unity
+ And so we were more comfortable with it and it also felt like I don't know
+ I just spend more time working on it overall. So it's more satisfied to with where I got it
+ But not for the same reasons I agree because we have more experience with unity
+ And I think there's a lot of headache with learning it at first and then going through with that
+ I think it was more a normal experience just because most of us knew how to work with you now
+ and then the flow is easier and it becomes easier to make progress when we went in
+ 417 you hit a road block. You're kind of like what do I do? But since we have that experience now
+ I feel as if it makes
+ All right, well then comparing the projects in this course then which one did you enjoy more?
+ Okay, anybody want to elaborate or add to that firstly, I think I enjoyed the room one more just because I was like
+ I think I did with like, you know, I got more out of the AR one
+ But like the room one was more fun because I was more self-indulgent
+ Let's say the room one I was able to be more creative. I mean the AR one was great
+ I love the AR one and I feel like what we did with the with our AR room was
+ Pretty good and I was pretty satisfied with it
+ But I feel like the VR room itself because we kind of were given whatever direction we wanted to go in
+ Having that element of freedom was awesome. I agree. Yeah, I didn't like the restrictions on the AR projects
+ I like being able to change what I want to do if something wasn't working
+ One specific thing. I definitely like the VR personal room better also because of the mass amount more support
+ I feel like XR toolkit has over the OVR. Oh, OVR was just such a pain to work with but XR toolkit is very
+ The AR stuff like the OVR toolkit gave us a lot of trouble
+ Because the we kept mentioning it during the demo but the snapped interactables
+ No matter what we did would not work but like the XR sockets whenever we were doing that
+ Now we're fine
+ Do you think this course should continue using a real client for the team project? Why or why not? I think it's good
+ Because like a lot of the people that get hired in like this sort of game development industry is for like client projects for this
+ For like simulations because that and so like it's good to give people the experience of that to show what it's like
+ Just so that like, you know, they aren't expecting it to only be developing games and so
+ Yeah, also, I feel like having that tiny degree of stress in a fire lit under you is a good motivator
+ Instead of waiting till like the very last minute to like, you know
+ Do stuff because I know sometimes I can be guilty of that but definitely having it
+ with mistakes from much higher it definitely
+ Helps one become more motivated
+ What were some of the challenges you encountered such as using GitHub or working with in the time constraints
+ Unity seem like
+ It does understand the different game options and how they're separate so tries to push them all together and it just doesn't understand how it works
+ I think having a basic starting point for everyone to kick off because I feel like there was a lot of mismatch
+ Like y'all use XR. I use they are pretty fat and then mixing that together. It's really bad
+ There's no one to blame on that. I think we need like system requirements or like version requirements
+ Yeah, version requirements and also like if you don't have unity version for this GitHub
+ We can help it with horrible with unity is the merge come but there is unity version control
+ You can only get that if you have a student account or let the school account
+ And see if you go through and do all this stuff
+ I didn't have to do that all so I never had that the only one that had it out of all this was usually right
+ Yeah, so I think having something like that
+ I tried using universal control from a personal project and ran into the I ran into an issue where it kept having connection issues
+ I'm not sure if that was just reminding though
+ By the school life. Yeah, it's locked. Yeah. It's locked. I feel like I have been at home as well
+ So it's a little problem
+ But like one thing I will notice like I had I used it for a project with another friend like some years ago
+ And one tip that was really helpful
+ It actually told you when someone was adding a different file or like a different scene or something
+ So it wouldn't let you go and do it or at least it would warn you ahead of time which helped prevent merge
+ How did the doing the project help you learn about the systems analysis and design process especially in a mixed reality development context
+ How did doing the project help you learn about the systems analysis and design process especially in a mixed reality development context?
+ So it's like way different compared to just like a rudimentary kind of like standard mouse and keyboard
+ There's a lot more to really think about like instead of okay. What controls can I use?
+ It's like how can I make this intuitive to actually use as if it were something real that you could use with your hands
+ Especially if you're using like mid-XR. So I guess like the design analysis and different approaches
+ Were very you know interesting being I've never developed in VR before and it was just I don't know
+ it was just very different and kind of
+ It's instead of how can I make this feel realistic to the player with like a
+ Keyboard and mouse is very much so how would this be actually done in real life, which was kind of interesting. I think my mindset was like
+ an accessibility first kind of thing because if
+ within an AR space
+ Things are not breathable and if they cannot reach where they need to go or they have to get up and walk around
+ It's very hard for you to think things done, especially if it's like something
+ It's like meticulous as a nanolab. If that isn't immediately recognizable
+ I think what was it wheels, but y'all's product was like the labels and stuff was really great because that will let's see like hey
+ This is immediately what it is, but then there's also the cost of extra development
+ It's a very big trade-all
+ Yeah, cuz again like with the personal VR room and this I know that this is just
+ Development in general, but it was very much so like okay like for the pizza shop
+ It's like I'm making an oven
+ So now I have to like think about how do I you know?
+ Where could the oven be grabble like what can I do like the mechanics that get involved in it and everything are very different and
+ Again, yeah, the accessibility of you're not moving around in a you know
+ 2d 3d space actually like you're in room scale and again like we even had some issues where it's like
+ The boundary stuff is kind of difficult because you might be trying to like reach and then you hit a wall or like punch a bookcase
+ Look I've done several times
+ How did the feedback from the client
+ Motivates you to complete the project compared to feedback from an instructor alone
+ There was not really any I feel like if there was some it would have helped motivate
+ So I guess there's just a note for the feedback from the client would be I imagine would hope to be fair
+ Gym we just really hasn't given much feedback in general. So just say on a I think if we knew more information about the process
+ Better because there's a lot of questions that we had that never really got answered
+ Raise your hand within making your process you felt lost about the steps of which to take
+ Note that that's over a majority
+ I just had to make that
+ You have things in your fault. I just feel like it's like
+ Like there's no talking like usually in like a project like this
+ Work every week or two weeks
+ Yeah, I do have to say the positive feedback that we got with what little that we did get
+ Was pretty reassuring that we are on the right track
+ But yeah going forward it would be
+ good for like maybe a list of requirements potentially they expect of us as well as a
+ Thing about that is just like they don't know exactly what's going into the development process either
+ So it's like
+ I think yeah, just
+ Or it's like they can be whether things are even possible
+ Learning that's like hey, this is what we have so far in it one but let's apply to see things and help students have a working state
+ So they have point from the halfway in this semester
+ That also solves that
+ Because if it's not working then everything's compatible that makes sense back in this semester
+ It's like
+ Yeah, we have like several different versions of different unity and different toolkits and everything
+ In general does getting feedback from a faculty member or the client affect your enjoyment of the project and how so
+ I think it really depends on like where you're at with the project like if you're doing really well
+ That then it can only help encourage you to keep working on it
+ But if you're starting to find a fall behind then it might stress you out a lot
+ I do think it's better to have it though
+ Yeah, it was nice to know if we're on the right track or not or if we need to ditch something because it's too much work
+ What kind of feedback positive or negative do you find more motivating and why
+ I was a negative I like I like understanding what I'm doing wrong and they don't like so I can improve on it
+ But better is that it I want them to tell me what they would expect and what they would rather us do not just say
+ You suck and this is terrible
+ I don't like that because that's just criticism. That is like gentle guidance. That's not feedback
+ I just you know if it's like that bench is not really, you know, I don't really like the look at a bench or you know
+ I don't know. Yeah, it's like yeah. It's not a war action
+ Or like, you know, hey, I really don't like how it's like
+ You use this button to do something. Why don't we use this button and it's like, okay, if that's what you want
+ That's what you want
+ Because at the end of the day that the ones using it every single day not me unless I'm, you know
+ Working there and have to use it eventually
+ But if I'm making it for them to use every day, I'd rather than be much more comfortable with how it functions than me
+ Do you have any other comments about the project especially in terms of your motivation confidence
+ knowledge or enjoyment
+ For which you are not air the client project
+ I feel my knowledge with just unity in general and just how that works in game development and different ways to think about
+ How to do things like that has like vastly expanded compared to how it was going in
+ So I feel like confidence as a developer as well as knowledge with the tool sets and everything is definitely increase
+ So I loved it. I think a good metric is I feel like how to go into a 48-hour game
+ Hell yeah, she's like a huge fan. Yeah, like from this from this class
+ I feel like I can go into it like with just two other people and I can do
+ 75% of the development right and be pretty well off yeah like with unity
+ Yeah things like that where I say a game jam or just really like quick turnaround creative just make something
+ I feel a hell of a lot more confident now being able to do something like that than I was
+ Right like I get to set up a proof of concept then get things going pretty
+ Anyone else wanting to contribute anything
+ [BLANK_AUDIO]
